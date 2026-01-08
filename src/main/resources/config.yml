@@ -1,0 +1,17 @@
+mode: STRICT  # STRICT or CUSTOM
+
+defaults:
+  replace-with: STONE
+  hide-all-ores: true
+
+discord:
+  enabled: false
+  webhook-url: ""
+  notify:
+    startup: true
+    reload: true
+    warnings: true
+
+logging:
+  startup: true
+  warnings: true

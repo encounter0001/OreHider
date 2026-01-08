@@ -23,10 +23,11 @@
             <url>https://repo.papermc.io/repository/maven-public/</url>
         </repository>
         <repository>
-            <id>protocolib</id>
-            <url>https://repo.dmulloy2.net/repository/public/</url>
+        <id>central</id>
+            <url>https://repo.maven.apache.org/maven2</url>
         </repository>
-    </repositories>
+     </repositories>
+
 
     <dependencies>
         <dependency>
